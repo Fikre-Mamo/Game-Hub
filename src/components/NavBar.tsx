@@ -1,0 +1,15 @@
+import { HStack, Image, Text } from "@chakra-ui/react";
+import logo from "/Logo/logo.webp"
+
+function NavBar() {
+    return (
+        <>
+            <HStack>
+                <Image src={logo} boxSize="60px"/>
+                <Text>Logo</Text>
+            </HStack>
+        </>
+    );
+}
+
+export default NavBar;
